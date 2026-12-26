@@ -1,4 +1,4 @@
-# Mathematics of Neural Data Analysis
+# Mathematics of Neural Data Analysis and Modeling
 
 This book accompanies the tutorials on [my Bilibili channel](https://space.bilibili.com/523269054). Although the video descriptions are in Chinese, **every video has an English version**.
 
