@@ -1,6 +1,6 @@
 # From Zero to Neuro
 
-[English PDF](https://github.com/YuBehaviorLab/From_Zero_to_Neuro/raw/refs/heads/main/From_Zero_to_Neuro.pdf) · [中文版 PDF](https://github.com/YuBehaviorLab/From_Zero_to_Neuro/raw/refs/heads/main/从零开始，读懂神经元.pdf) · [Roadmap](ROADMAP.md)
+[English PDF](https://github.com/YuBehaviorLab/From_Zero_to_Neuro/raw/refs/heads/main/From_Zero_to_Neuro.pdf) · [中文版 PDF](https://github.com/YuBehaviorLab/From_Zero_to_Neuro/raw/refs/heads/main/从零开始，读懂神经元.pdf)
 
 This book accompanies the tutorials on [my Bilibili channel](https://space.bilibili.com/523269054). Although the video descriptions are in Chinese, **every video has an English version**.
 
